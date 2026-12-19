@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+{% block title %}{{ project.name }} · Nguyễn Thị Lụa{% endblock %}
+
+{% block body %}
+<main id="main" class="case-page">
+    <section class="case-hero">
+        <div class="wrap case-hero-grid{% if not cover %} case-text-only{% endif %}">
+            <div class="case-intro">
+                <a class="case-back" href="{{ url_for('index', _anchor='du-an') }}">
+                    ← Dự án nổi bật
+                </a>
+
+                <h1>{{ project.name }}</h1>
+                <span class="case-category">{{ project.category }}</span>
+                <p>{{ project.description }}</p>
+
+                {% if project.stack %}
+                <ul class="case-stack" aria-label="Công nghệ">
+                    {% for tech in project.stack.split('·') %}
+                    <li>{{ tech.strip() }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+
+                {% if project.github_url or project.demo_url %}
+                <div class="case-controls">
+                    {% if project.github_url %}
+                    <a class="button" href="{{ project.github_url }}">GitHub</a>
+                    {% endif %}
+                    {% if project.demo_url %}
+                    <a class="button" href="{{ project.demo_url }}">Xem demo</a>
+                    {% endif %}
+                </div>
+                {% endif %}
+            </div>
+
+            {% if cover %}
+            <img class="case-cover"
+                 src="{{ url_for('static', filename=cover) }}"
+                 alt="Ảnh bìa dự án {{ project.name }}">
+            {% endif %}
+        </div>
+    </section>
+
+    <div class="wrap case-content">
+        <div class="case-info">
+            <section class="case-panel">
+                <h2>Tổng quan</h2>
+                <p>{{ project.overview or project.description }}</p>
+            </section>
+
+            {% if project.features %}
+            <section class="case-panel">
+                <h2>Tính năng chính</h2>
+                <ul>
+                    {% for feature in project.features %}
+                    <li>{{ feature }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+            {% endif %}
+
+            {% if project.contributions %}
+            <section class="case-panel case-contributions">
+                <h2>Phần việc của tôi</h2>
+                <ul>
+                    {% for task in project.contributions %}
+                    <li>{{ task }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+            {% endif %}
+        </div>
+
+        {% if gallery %}
+        {% set first = gallery[0] %}
+        <section class="case-gallery" data-gallery aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Khám phá tính năng</h2>
+
+            <figure class="case-showcase case-panel">
+                <a class="case-stage" data-zoom
+                   href="{{ url_for('static', filename=first.image) }}"
+                   aria-label="Phóng to ảnh đang xem">
+                    <img data-current-image
+                         src="{{ url_for('static', filename=first.image) }}"
+                         alt="{{ first.alt or first.title }}">
+                </a>
+
+                <figcaption>
+                    <div aria-live="polite" aria-atomic="true">
+                        <p class="case-group" data-current-group>
+                            {{ first.group or "Giao diện" }}
+                        </p>
+                        <h3 data-current-title>{{ first.title }}</h3>
+                        <p data-current-caption>{{ first.caption }}</p>
+                    </div>
+                    <div class="case-controls">
+                        {% if gallery|length > 1 %}
+                        <button type="button" data-prev hidden>← Trước</button>
+                        <button type="button" data-next hidden>Sau →</button>
+                        {% endif %}
+                        <a class="button" data-zoom
+                           href="{{ url_for('static', filename=first.image) }}">
+                            Phóng to
+                        </a>
+                    </div>
+                </figcaption>
+            </figure>
+
+            {% if gallery|length > 1 %}
+            <div class="case-thumbs" data-thumbs hidden>
+                {% for group, items in gallery_groups.items() %}
+                <div class="case-thumb-group">
+                    <h3>{{ group }}</h3>
+                    <div class="case-thumb-row">
+                        {% for index, shot in items %}
+                        <button type="button" class="case-thumb"
+                                aria-pressed="{{ 'true' if index == 0 else 'false' }}"
+                                data-shot="{{ index }}"
+                                data-image="{{ url_for('static', filename=shot.image) }}"
+                                data-title="{{ shot.title }}"
+                                data-caption="{{ shot.caption }}"
+                                data-alt="{{ shot.alt or shot.title }}"
+                                data-group="{{ group }}">
+                            <img src="{{ url_for('static', filename=shot.image) }}"
+                                 alt="" loading="lazy">
+                            <span>{{ shot.title }}</span>
+                        </button>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            <dialog class="case-dialog" data-dialog aria-labelledby="case-dialog-title">
+                <div class="case-dialog-bar">
+                    <h2 id="case-dialog-title" data-dialog-title></h2>
+                    <form method="dialog">
+                        <button type="submit" autofocus>Đóng</button>
+                    </form>
+                </div>
+                <img data-dialog-image alt="">
+            </dialog>
+        </section>
+        <script src="{{ url_for('static', filename='js/project-gallery.js') }}" defer></script>
+        {% endif %}
+    </div>
+</main>
+{% endblock %}

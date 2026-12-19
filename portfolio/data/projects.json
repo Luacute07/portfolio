@@ -1,0 +1,303 @@
+[
+  {
+    "slug": "mye-store",
+    "name": "MyEStore",
+    "category": "Thương mại điện tử",
+    "stack": "ASP.NET Core MVC · EF Core · SQL Server",
+    "description": "Website bán hàng với đăng nhập, phân quyền, quản lý đơn hàng và thống kê doanh thu.",
+    "card_image": "images/mye-store.webp",
+    "card_tech": "ASP.NET Core MVC · EF Core",
+    "overview": "MyEStore là website bán hàng  dành cho khách mua hàng và người quản trị cửa hàng. Khách có thể xem sản phẩm, còn người quản trị theo dõi đơn hàng và doanh thu.",
+    "contributions": [],
+    "cover_image": "images/mye-store.webp",
+    "gallery": [
+      {
+        "image": "images/mye-store.webp",
+        "title": "Trang chủ",
+        "caption": "Trang chủ giới thiệu chương trình khuyến mãi và dẫn khách đến các khu vực mua sắm.",
+        "alt": "Trang chủ MyEStore với banner và thanh điều hướng",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-dang-ky.png",
+        "title": "Đăng ký",
+        "caption": "Khách tạo tài khoản bằng họ tên, email và mật khẩu. Biểu mẫu có trường xác nhận mật khẩu trước khi gửi.",
+        "alt": "Biểu mẫu đăng ký tài khoản MyEStore",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-dang-nhap.png",
+        "title": "Đăng nhập",
+        "caption": "Khách quay lại đăng nhập bằng email và mật khẩu để truy cập tài khoản.",
+        "alt": "Biểu mẫu đăng nhập MyEStore với trường email và mật khẩu",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-noi-bat.png",
+        "title": "Sản phẩm nổi bật",
+        "caption": "Khách xem nhanh giá ưu đãi, đánh giá và tình trạng còn hàng trước khi chọn mua hoặc lưu yêu thích.",
+        "alt": "Các thẻ sản phẩm nổi bật có giá bán và nút mua",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-danh-sach-san-pham.png",
+        "title": "Danh sách sản phẩm",
+        "caption": "Khách tìm theo tên, lọc theo danh mục và khoảng giá, rồi sắp xếp kết quả theo nhu cầu.",
+        "alt": "Danh sách sản phẩm MyEStore với bộ lọc bên trái",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-chi-tiet-san-pham.png",
+        "title": "Chi tiết sản phẩm",
+        "caption": "Khách xem nhiều ảnh, giá và tồn kho, sau đó chọn số lượng để mua ngay hoặc thêm vào giỏ.",
+        "alt": "Chi tiết bàn cắm trại có bộ ảnh, giá và nút thêm vào giỏ hàng",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-gio-hang.png",
+        "title": "Giỏ hàng",
+        "caption": "Khách chọn mặt hàng muốn đặt, cập nhật số lượng và xem giá tạm tính trước khi đi tiếp.",
+        "alt": "Giỏ hàng có danh sách sản phẩm và khung tóm tắt đơn hàng",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-dat-hang.png",
+        "title": "Đặt hàng",
+        "caption": "Khách điền thông tin giao hàng, áp dụng mã giảm giá nếu có và chọn COD, PayPal hoặc VNPay.",
+        "alt": "Màn hình đặt hàng với thông tin giao hàng và các phương thức thanh toán",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-don-hang-cua-toi.png",
+        "title": "Đơn hàng của tôi",
+        "caption": "Sau khi đặt, khách có thể tra cứu đơn theo mã hoặc tên sản phẩm và theo dõi từng trạng thái xử lý.",
+        "alt": "Trang theo dõi đơn hàng của khách với bộ lọc trạng thái",
+        "group": "Mua hàng"
+      },
+      {
+        "image": "images/mye-store-admin-tong-quan.png",
+        "title": "Tổng quan cửa hàng",
+        "caption": "Quản trị viên xem các chỉ số chính, đơn hàng gần đây và truy cập nhanh các chức năng thường dùng.",
+        "alt": "Bảng tổng quan quản trị với các chỉ số và đơn hàng gần đây",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-danh-muc.png",
+        "title": "Quản lý danh mục",
+        "caption": "Quản trị viên tìm kiếm và quản lý các nhóm sản phẩm, theo dõi số sản phẩm và trạng thái của từng nhóm.",
+        "alt": "Bảng danh mục sản phẩm có bộ lọc và trạng thái",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-san-pham.png",
+        "title": "Quản lý sản phẩm",
+        "caption": "Quản trị viên tra cứu sản phẩm theo danh mục hoặc trạng thái và xem giá bán, số lượng tồn trong cùng một bảng.",
+        "alt": "Bảng sản phẩm có ảnh, giá bán, tồn kho và thao tác quản lý",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-ton-kho.png",
+        "title": "Quản lý tồn kho",
+        "caption": "Màn hình phân biệt hàng còn, sắp hết và đã hết để quản trị viên dễ xác định mặt hàng cần bổ sung.",
+        "alt": "Trang tồn kho với các chỉ số và bảng số lượng tồn từng sản phẩm",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-don-hang.png",
+        "title": "Quản lý đơn hàng",
+        "caption": "Quản trị viên lọc đơn theo ngày, trạng thái hoặc phương thức thanh toán, rồi mở đơn để kiểm tra và cập nhật xử lý.",
+        "alt": "Màn hình quản lý đơn hàng với bộ lọc và bảng trạng thái",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-danh-gia.png",
+        "title": "Quản lý đánh giá",
+        "caption": "Quản trị viên xem phân bố điểm đánh giá, lọc theo số sao và theo dõi trạng thái hiển thị của nhận xét.",
+        "alt": "Trang quản lý đánh giá có biểu đồ phân bố điểm và bộ lọc",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-khach-hang.png",
+        "title": "Quản lý khách hàng",
+        "caption": "Quản trị viên tra cứu tài khoản và theo dõi trạng thái hoạt động, số đơn và giá trị đơn hàng của từng khách.",
+        "alt": "Danh sách tài khoản khách hàng và các chỉ số liên quan",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-ma-giam-gia.png",
+        "title": "Quản lý mã giảm giá",
+        "caption": "Quản trị viên theo dõi giá trị ưu đãi, điều kiện áp dụng, thời gian hiệu lực và lượt sử dụng của từng mã.",
+        "alt": "Danh sách mã giảm giá với điều kiện và trạng thái hiệu lực",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-doanh-thu.png",
+        "title": "Thống kê doanh thu",
+        "caption": "Quản trị viên chọn khoảng thời gian để xem doanh thu thực thu, giá trị đơn hàng và biểu đồ doanh thu theo ngày.",
+        "alt": "Báo cáo doanh thu với bộ lọc ngày, chỉ số tổng hợp và biểu đồ",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/mye-store-admin-bieu-do.png",
+        "title": "Phân tích đơn hàng và sản phẩm bán chạy",
+        "caption": "Hai biểu đồ tóm tắt trạng thái đơn và phương thức thanh toán. Bảng bên dưới xếp hạng các sản phẩm bán chạy.",
+        "alt": "Biểu đồ trạng thái đơn, phương thức thanh toán và bảng sản phẩm bán chạy",
+        "group": "Quản trị"
+      }
+      ],
+    "features": [ "Đăng nhập và phân quyền", "Quản lý sản phẩm và đơn hàng", "Thống kê doanh thu" ]
+  },
+
+  {
+    "slug": "library-advanced",
+    "name": "LibraryAdvanced",
+    "category": "Quản lý thư viện",
+    "stack": "ASP.NET Core MVC · EF Core",
+    "description": "Ứng dụng quản lý sách, phiếu mượn và thống kê hoạt động thư viện.",
+    "card_image": "images/library-advanced.webp",
+    "card_tech": "ASP.NET Core MVC · EF Core",
+    "overview": "LibraryAdvanced là ứng dụng quản lý thư viện dành cho độc giả và quản trị viên. Độc giả tra cứu sách và theo dõi hạn trả. Quản trị viên quản lý đầu sách, danh mục, người dùng, phiếu mượn và thống kê.",
+    "cover_image": "images/library-advanced.png",
+    "gallery": [
+      {
+        "image": "images/library-advanced.png",
+        "title": "Giới thiệu thư viện",
+        "caption": "Trang giới thiệu dẫn người dùng đến chức năng đăng nhập hoặc tạo tài khoản độc giả.",
+        "alt": "Trang giới thiệu LibraryAdvanced với nút đăng nhập và đăng ký",
+        "group": "Tài khoản"
+      },
+      {
+        "image": "images/library-dang-nhap.png",
+        "title": "Đăng nhập",
+        "caption": "Người dùng nhập tên đăng nhập và mật khẩu để vào hệ thống thư viện.",
+        "alt": "Biểu mẫu đăng nhập LibraryAdvanced",
+        "group": "Tài khoản"
+      },
+      {
+        "image": "images/library-dang-ky.png",
+        "title": "Tạo tài khoản",
+        "caption": "Người dùng tạo tài khoản mới. Hệ thống mặc định gán vai trò Độc giả cho tài khoản đăng ký từ màn hình này.",
+        "alt": "Biểu mẫu tạo tài khoản với vai trò Độc giả mặc định",
+        "group": "Tài khoản"
+      },
+      {
+        "image": "images/library-doc-gia.png",
+        "title": "Trang chủ độc giả",
+        "caption": "Độc giả xem sách nổi bật và truy cập nhanh danh sách sách đang mượn, lịch sử mượn và thông báo.",
+        "alt": "Trang chủ dành cho độc giả với menu thư viện cá nhân",
+        "group": "Độc giả"
+      },
+      {
+        "image": "images/library-xem-sach.png",
+        "title": "Tra cứu sách",
+        "caption": "Độc giả tìm theo tên sách hoặc tác giả, lọc theo thể loại và tình trạng còn sách.",
+        "alt": "Danh sách sách có ảnh bìa, bộ lọc và tình trạng còn sách",
+        "group": "Độc giả"
+      },
+      {
+        "image": "images/library-dang-muon.png",
+        "title": "Sách đang mượn",
+        "caption": "Độc giả xem phiếu mượn đang mở, đầu sách và số lượng đã mượn.",
+        "alt": "Danh sách sách đang mượn hiển thị theo phiếu",
+        "group": "Độc giả"
+      },
+      {
+        "image": "images/library-lich-su.png",
+        "title": "Lịch sử mượn",
+        "caption": "Mục này hiển thị các phiếu đã hoàn tất. Ảnh minh họa giao diện khi chưa có lịch sử.",
+        "alt": "Trang lịch sử mượn ở trạng thái chưa có phiếu hoàn tất",
+        "group": "Độc giả"
+      },
+      {
+        "image": "images/library-thong-bao.png",
+        "title": "Thông báo quá hạn",
+        "caption": "Độc giả thấy hạn trả, số ngày quá hạn và có thể mở phiếu liên quan ngay từ thông báo.",
+        "alt": "Thông báo sách quá hạn có hạn trả và nút Xem phiếu",
+        "group": "Độc giả"
+      },
+      {
+        "image": "images/library-admin.png",
+        "title": "Tổng quan quản trị",
+        "caption": "Quản trị viên xem tổng số sách, số sách đang mượn và tổng lượt mượn trước khi vào từng chức năng.",
+        "alt": "Dashboard LibraryAdvanced dành cho quản trị viên",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-quan-ly-sach.png",
+        "title": "Quản lý sách",
+        "caption": "Quản trị viên tra cứu đầu sách và xem tác giả, thể loại, số lượng và tình trạng trong cùng một danh sách.",
+        "alt": "Danh sách quản lý sách có bộ lọc và các thao tác",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-them-sach.png",
+        "title": "Thêm sách",
+        "caption": "Biểu mẫu nhập tên sách, tác giả, danh mục, số lượng và tải ảnh bìa.",
+        "alt": "Biểu mẫu thêm sách có trường chọn ảnh bìa",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-danh-muc.png",
+        "title": "Quản lý danh mục",
+        "caption": "Quản trị viên tìm danh mục, xem số đầu sách trong từng nhóm và cập nhật tên danh mục.",
+        "alt": "Bảng danh mục và số lượng sách theo từng nhóm",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-them-danh-muc.png",
+        "title": "Thêm danh mục",
+        "caption": "Quản trị viên tạo danh mục mới để phân loại đầu sách trong thư viện.",
+        "alt": "Biểu mẫu nhập tên danh mục mới",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-phieu-muon.png",
+        "title": "Danh sách phiếu mượn",
+        "caption": "Quản trị viên tra cứu theo tên người mượn, lọc trạng thái và nhận biết phiếu quá hạn qua cột hạn trả.",
+        "alt": "Bảng phiếu mượn với trạng thái đã trả và quá hạn",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-in-phieu.png",
+        "title": "In phiếu mượn",
+        "caption": "Bản in trình bày thông tin phiếu, danh sách sách, tổng số lượng và vị trí ký xác nhận.",
+        "alt": "Bản in phiếu mượn sách với bảng chi tiết và chỗ ký",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-nguoi-dung.png",
+        "title": "Quản lý người dùng",
+        "caption": "Quản trị viên tìm tài khoản, xem vai trò và trạng thái hoạt động, rồi chọn thao tác quản lý phù hợp.",
+        "alt": "Bảng người dùng với vai trò Reader và Admin",
+        "group": "Quản trị"
+      },
+      {
+        "image": "images/library-top-3.png",
+        "title": "Top 3 sách được mượn nhiều",
+        "caption": "Báo cáo tổng hợp số sách đang được mượn và xếp hạng ba đầu sách có số lượng mượn cao nhất.",
+        "alt": "Bảng thống kê ba đầu sách được mượn nhiều nhất",
+        "group": "Thống kê"
+      },
+      {
+        "image": "images/library-bieu-do.png",
+        "title": "Biểu đồ mượn sách",
+        "caption": "Quản trị viên chọn khoảng thời gian để so sánh số lượng mượn theo đầu sách. Giao diện có nút xuất Excel.",
+        "alt": "Biểu đồ cột số lượng sách được mượn có bộ lọc ngày và nút xuất Excel",
+        "group": "Thống kê"
+      }
+    ],
+    "features": [ "Quản lý sách", "Tra cứu và in phiếu mượn", "Thống kê sách được mượn nhiều" ]
+  },
+
+  {
+    "slug": "qlks",
+    "name": "QLKS",
+    "category": "Quản lý khách sạn",
+    "stack": "WinForms · SQL Server",
+    "description": "Ứng dụng quản lý phòng, khách hàng và hóa đơn khách sạn.",
+    "card_image": "images/QLKS.webp",
+    "card_tech": "WinForms · SQL Server",
+    "features": [ "Quản lý phòng và loại phòng", "Quản lý khách hàng", "Quản lý hóa đơn" ]
+  }
+
+]

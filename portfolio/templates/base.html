@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Nguyễn Thị Lụa · Portfolio{% endblock %}</title>
+<script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/site.css') }}">
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header>
+<nav class="wrap" aria-label="Điều hướng chính">
+<a class="brand" href="{{ url_for('index') }}">Lụa Nguyễn</a>
+<div class="links">
+<a href="{{ url_for('index', _anchor='gioi-thieu') }}">Giới thiệu</a>
+<a href="{{ url_for('index', _anchor='du-an') }}">Dự án</a>
+<a href="{{ url_for('index', _anchor='ky-nang') }}">Kỹ năng</a>
+<a href="{{ url_for('index', _anchor='lien-he') }}">Liên hệ</a>
+</div>
+<button id="theme" type="button"
+        aria-label="Chế độ tối" aria-pressed="false" hidden>
+    <span class="sun" aria-hidden="true">☀</span>
+    <span class="moon" aria-hidden="true">☾</span>
+</button>
+</nav>
+</header>
+{% block body %}{% endblock %}
+<footer class="wrap">Nguyễn Thị Lụa · Portfolio</footer>
+</body>
+</html>

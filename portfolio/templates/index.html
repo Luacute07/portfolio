@@ -1,0 +1,228 @@
+{% extends 'base.html' %}
+
+{% block body %}
+<main id="main">
+    <section class="hero" aria-labelledby="name">
+        <div class="wrap hero-grid">
+            <div class="intro">
+                <h1 id="name">Nguyễn Thị Lụa</h1>
+                <p>Sinh viên Công nghệ thông tin<br>Định hướng phát triển web</p>
+
+                <div class="actions">
+                    <a class="button primary" href="#du-an">Xem dự án →</a>
+                    <a class="button" href="#lien-he">Liên hệ</a>
+                </div>
+            </div>
+
+            <div class="scene" aria-hidden="true">
+                <img class="whale-layer"
+                     src="{{ url_for('static', filename='images/kinh-ngu-ho-diep.webp') }}"
+                     alt="">
+                <div class="portrait">L</div>
+                <img class="fin-layer"
+                     src="{{ url_for('static', filename='images/kinh-ngu-ho-diep.webp') }}"
+                     alt="">
+                <img class="butterfly-layer"
+                     src="{{ url_for('static', filename='images/kinh-ngu-ho-diep.webp') }}"
+                     alt="">
+            </div>
+        </div>
+    </section>
+
+    <section id="du-an" class="featured-projects" aria-labelledby="featured-title">
+        <div class="wrap">
+            <div class="featured-heading">
+                <h2 id="featured-title">Dự án nổi bật</h2>
+                <div class="featured-wave" aria-hidden="true">
+                    <svg viewBox="0 0 90 24" width="74" height="20"
+                         fill="none" focusable="false">
+                        <path d="M2 13C20 1 30 2 45 11S70 21 88 8"
+                              stroke="currentColor" stroke-width="2.5"
+                              stroke-linecap="round" />
+                        <path d="M2 16C19 5 32 6 47 15S72 21 88 10"
+                              stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" opacity=".55" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="featured-grid">
+                {% for project in projects %}
+                <a class="featured-card"
+                   href="{{ url_for('detail', slug=project.slug) }}"
+                   aria-labelledby="featured-{{ project.slug }}">
+                    <div class="featured-media">
+                        {% if project.card_image %}
+                        <img src="{{ url_for('static', filename=project.card_image) }}"
+                             alt="Ảnh giao diện {{ project.name }}"
+                             loading="lazy" decoding="async">
+                        {% else %}
+                        <div class="featured-placeholder" aria-hidden="true">
+                            {{ project.name }}
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="featured-copy">
+                        <h3 id="featured-{{ project.slug }}">{{ project.name }}</h3>
+                        <p>{{ project.category }}</p>
+                        <span class="featured-tech">
+                            {{ project.card_tech or project.stack }}
+                        </span>
+                    </div>
+
+                    <span class="featured-link">
+                        Xem chi tiết <span aria-hidden="true">→</span>
+                    </span>
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <section id="gioi-thieu" class="about-section" aria-labelledby="about-title">
+        <div class="wrap">
+            <div class="about-heading">
+                <h2 id="about-title">Giới thiệu</h2>
+                <div class="about-divider" aria-hidden="true">∿</div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-copy" data-about-reveal>
+                    <h3>Nguyễn Thị Lụa</h3>
+                    <p class="about-role">Sinh viên Công nghệ thông tin</p>
+
+                    <p>Tôi là Nguyễn Thị Lụa, sinh viên Công nghệ thông tin tại Đại học Nguyễn Tất Thành. Qua các dự án môn học, tôi đã thực hành phát triển phần mềm, xây dựng ứng dụng web và quản lý cơ sở dữ liệu.</p>
+
+                    <p>Tôi sử dụng AI để hỗ trợ lập trình, tìm nguyên nhân lỗi và tìm hiểu công nghệ mới. Bên cạnh phát triển phần mềm, tôi muốn học thêm về phần cứng máy tính và hệ thống nhúng để hiểu rõ hơn cách phần mềm tương tác với thiết bị.</p>
+
+                    <div class="about-goal">
+                        <span class="about-goal-icon" aria-hidden="true">
+                            <img src="{{ url_for('static', filename='images/vo-so.png') }}"
+                                 alt="" width="38" height="35">
+                        </span>
+
+                        <div>
+                            <h4>Định hướng học thêm</h4>
+                            <p>Phần cứng máy tính và hệ thống nhúng</p>
+                        </div>
+                    </div>
+                </div>
+
+                <figure class="about-portrait" data-about-reveal>
+                    <div class="about-portrait-frame">
+                        <span class="about-portrait-initial" aria-hidden="true">L</span>
+
+                        {#
+                        <img src="{{ url_for('static', filename='images/chan-dung.jpg') }}"
+                             alt="Chân dung Nguyễn Thị Lụa"
+                             loading="lazy" decoding="async">
+                        #}
+                    </div>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="ky-nang" class="skills-section" aria-labelledby="skills-title">
+        <div class="wrap">
+            <h2 id="skills-title">Kỹ năng</h2>
+            <div class="skills-divider" aria-hidden="true">
+                <span>∿</span>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skills-card">
+                    <div class="skills-card-body">
+                        <h3>Phát triển web</h3>
+                        <ul class="skills-list">
+                            <li>C# · ASP.NET Core MVC</li>
+                            <li>HTML · CSS · JavaScript</li>
+                            <li>Python · Flask</li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-card-links">
+                        <a href="{{ url_for('detail', slug='mye-store') }}">MyEStore</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="{{ url_for('detail', slug='library-advanced') }}">LibraryAdvanced</a>
+                        <span aria-hidden="true">·</span>
+                        <span>Portfolio</span>
+                    </div>
+                </article>
+
+                <article class="skills-card">
+                    <div class="skills-card-body">
+                        <h3>Cơ sở dữ liệu</h3>
+                        <ul class="skills-list">
+                            <li>SQL Server · T-SQL</li>
+                            <li>Entity Framework Core</li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-card-links">
+                        <a href="{{ url_for('detail', slug='mye-store') }}">MyEStore</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="{{ url_for('detail', slug='qlks') }}">QLKS</a>
+                    </div>
+                </article>
+
+                <article class="skills-card">
+                    <div class="skills-card-body">
+                        <h3>Công cụ &amp; kiểm thử</h3>
+                        <ul class="skills-list">
+                            <li>Git · GitHub</li>
+                            <li>Visual Studio · Postman</li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-card-links">
+                        <a href="#du-an">Xem dự án</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    {% set contact_email = 'nlua1965@gmail.com' %}
+    {% set github_url = 'https://github.com/Luacute07' %}
+    {% set cv_file = 'files/MY CV.pdf' %}
+
+    <section id="lien-he" class="contact-section" aria-labelledby="contact-title">
+        <div class="wrap">
+            <h2 id="contact-title">Liên hệ</h2>
+            <div class="skills-divider" aria-hidden="true"><span>∿</span></div>
+            <p class="contact-intro">Trao đổi về cơ hội thực tập và dự án web</p>
+
+            <div class="contact-cards">
+                <a class="contact-card" href="mailto:{{ contact_email }}">
+                    <span class="contact-icon" aria-hidden="true">✉</span>
+                    <h3>Email</h3>
+                    <span class="contact-value">{{ contact_email }}</span>
+                    <strong>Gửi email →</strong>
+                </a>
+
+                <a class="contact-card" href="{{ github_url }}">
+                    <span class="contact-icon" aria-hidden="true">&lt;/&gt;</span>
+                    <h3>GitHub</h3>
+                    <span class="contact-value">Luacute07</span>
+                    <strong>Xem hồ sơ →</strong>
+                </a>
+
+                {% if cv_file %}
+                <a class="contact-card"
+                   href="{{ url_for('static', filename=cv_file) }}"
+                   download>
+                    <span class="contact-icon" aria-hidden="true">↓</span>
+                    <h3>CV</h3>
+                    <span class="contact-value">Nguyễn Thị Lụa</span>
+                    <strong>Tải CV PDF ↓</strong>
+                </a>
+                {% endif %}
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="{{ url_for('static', filename='js/about.js') }}" defer></script>
+{% endblock %}
